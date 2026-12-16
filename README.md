@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Madhuri Palla 👋
 
-<!--
-**madhuripalla257-droid/madhuripalla257-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Java Full Stack Developer | B.Tech ECE Student
 
-Here are some ideas to get you started:
+I'm an engineering student passionate about software development and building practical applications. I'm continuously improving my programming and problem-solving skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Technical Skills
+
+- **Programming Languages:** Java, Python, C
+- **Database:** SQL
+- **Web Technologies:** HTML, CSS
+- **Tools:** Git, GitHub, VS Code
+- **Core Concepts:** Object-Oriented Programming, Data Structures
+
+## 🚀 Projects
+
+### 1. AI Gym Fitness Project
+An AI-based fitness assistant project designed to support fitness-related activities.
+
+### 2. Scholarship Compass India
+A platform that helps Indian students discover scholarships, check eligibility and explore application opportunities.
+
+## 📚 Currently Learning
+- Core Java
+- Data Structures and Algorithms
+- Advanced SQL
+- Java Full Stack Development
+
+## 🎯 Career Objective
+To become a skilled Software Developer and build efficient, real-world applications.
+
+## 📫 Connect With Me
+- GitHub: https://github.com/madhuripalla257-droid
+- LinkedIn: Add your LinkedIn profile URL
+
