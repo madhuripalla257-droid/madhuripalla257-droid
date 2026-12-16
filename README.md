@@ -31,5 +31,4 @@ To become a skilled Software Developer and build efficient, real-world applicati
 
 ## 📫 Connect With Me
 - GitHub: https://github.com/madhuripalla257-droid
-- LinkedIn: Add your LinkedIn profile URL
-
+- LinkedIn: https://www.linkedin.com/in/madhuri-palla-b597a0422/
